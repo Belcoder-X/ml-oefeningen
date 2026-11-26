@@ -13,4 +13,4 @@ model.fit(X, y)
 
 lening = pd.DataFrame({"inkomen": [2450], "schulden": [1750]})
 voorspelling = model.predict(lening)
-print(voorspelling)
+print(int(voorspelling))

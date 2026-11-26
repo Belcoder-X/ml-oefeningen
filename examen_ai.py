@@ -15,3 +15,7 @@ model.fit(X, y)
 examen = pd.DataFrame({"studie_uren": [5], "aanwezigheid": [80]})
 voorspelling = model.predict(examen)
 print(int(voorspelling[0]))
+
+import joblib
+
+joblib.dump(model, "examen_model.joblib")
